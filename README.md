@@ -8,6 +8,7 @@ Project Overview
 
 The Scratch Image Classifier is an AI-based system designed to automatically detect product quality by classifying images as Good or Scratched. The solution automates quality control, reduces manual inspection, and improves accuracy and efficiency.
 
+
 Key Features
 
 Image Classification: Automatically detects scratches on products using deep learning.
@@ -20,6 +21,7 @@ Data Augmentation & Preprocessing: Handles image resizing, normalization, and au
 
 Technical Details
 
+
 1. Dataset:
 
 Images of Good vs Scratched products
@@ -28,6 +30,7 @@ Preprocessing: Resize to 128x128 pixels, normalization, augmentation
 
 Split: 80% training, 20% testing
 
+
 2. Model Architecture:
 
 Convolutional Neural Network (CNN)
@@ -35,6 +38,7 @@ Convolutional Neural Network (CNN)
 Input → Conv + Pool → Flatten → Dense → Output (Softmax)
 
 Fine-Tuning applied to improve model generalization
+
 
 3. Training & Evaluation:
 
@@ -47,6 +51,7 @@ Epochs: 20–30
 Accuracy: ~92%
 
 Fine-Tuned model for better performance
+
 
 4. Deployment:
 
@@ -78,6 +83,7 @@ Streamlit app supports real-time usage
 
 High reliability in distinguishing Good vs Scratched images
 
+
 Future Improvements:
 
 Expand dataset to include more defect types
@@ -85,6 +91,7 @@ Expand dataset to include more defect types
 Use transfer learning for faster training and higher accuracy
 
 Multi-class defect classification
+
 
 Tools & Technologies
 
